@@ -5,3 +5,4 @@ Welcome to the SARS-COV-2 wiki!
 Find README.md
 
 These are the demands for this app. You are free to create your own repository IF you agree with ALL in README.md
+and the startup icon is taken from the picture in this wiki.
