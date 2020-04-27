@@ -17,4 +17,5 @@ Hardware for best contributers iMac, smartphones (TO DO)
 
 Current Bitcoin balance 0.00003223 BTC
 [Please donate](bitcoin:1JizvA4UqVUX2DCF95YTzoEj4QUouRQS2Q?message=Thank%20you%20for%20your%20donation%20to%20a%20new%20open%20source%20project) 10 USD, 9.22 EUR or 0.0013 BTC to 
-![](https://imgur.com/LZWyzZ7)
+[img]https://i.imgur.com/LZWyzZ7.png[/img]
+
