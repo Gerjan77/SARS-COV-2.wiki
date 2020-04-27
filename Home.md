@@ -8,16 +8,11 @@ The principle of compilability reaches further than 'open source'. Any software 
 'cross-platform' means the app will run on any machine with a CPU. The developer limits this statement to 'smartphones build from 2015 to 2020'
 
 Find README.md
-
 These are the demands for this app. You are free to join this project IF you agree with ALL in README.md
 
 All the hardware you need is a new iMac or hackingtosh, all the software you need is defined in this repository. Possibly Xamarin can be installed on a windows platform, but this will exclude you from being a software tester or developer. Smartphones are tested with build and published app files.
 
-Donations are used to buy:
-
-Apple Developer license for main contributer (TO DO)
-Google App Developer license for main contributer (TO DO)
-Hardware for best contributers iMac, smartphones (TO DO)
+Donations are needed for * Apple Developer license for main contributer (TO DO) * Google App Developer license for main contributer (TO DO) * Hardware for best contributers iMac, smartphones (TO DO)
 
 Current Bitcoin balance 0.00003223 BTC
 Please donate 10 USD, 9.22 EUR or 0.0013 BTC to 
