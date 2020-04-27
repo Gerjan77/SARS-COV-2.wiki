@@ -2,12 +2,16 @@ Welcome to the SARS-COV-2 wiki!
 
 ![img](https://www.genengnews.com/wp-content/uploads/2020/03/225687_web-e1583178436414.jpg)
 
+SARS-COV-2 is a compilable app, cross-platform for smartphones. The startup icon is taken from the picture in this wiki.
+
+The principle of compilability reaches further than 'open source'. Any software tester is able to compile the open source software just as efficient as the developer(s). 
+'cross-platform' means the app will run on any machine with a CPU. The developer limits this statement to 'smartphones build from 2015 to 2020'
+
 Find README.md
 
-These are the demands for this app. You are free to create your own repository IF you agree with ALL in README.md
-and the startup icon is taken from the picture in this wiki.
+These are the demands for this app. You are free to join this project IF you agree with ALL in README.md
 
-All the hardware you need is an up-to-date iMac or hackingtosh, all the software you need is Xcode, Xamarin and this repository. Possibly Xamarin can be installed on a windows platform, but this will exclude you from the compile testing matrix. Smartphones are tested with build and published app files.
+All the hardware you need is a new iMac or hackingtosh, all the software you need is defined in this repository. Possibly Xamarin can be installed on a windows platform, but this will exclude you from being a software tester or developer. Smartphones are tested with build and published app files.
 
 Donations are used to buy:
 
