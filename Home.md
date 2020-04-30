@@ -17,10 +17,7 @@ The definitions needed to see if a goal from README.md is met.
 
 CONTRIBUTING.md
 
-The template for a testreport. Install 
-`<>Code -> Releases -> Latest android package `
-and Contribute your 
-`Issues -> New Issue -> Test Report [Get Started] -> [Preview]`
+The template for a testreport. Install `<>Code -> Releases -> Latest android package` on your smartphone as soon as it is available and Contribute your `Issues -> New Issue -> Test Report [Get Started] -> [Preview]` testreport.
 
 PLANNING.md 
 
