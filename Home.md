@@ -7,14 +7,24 @@ SARS-COV-2 is a compilable app, cross-platform for smartphones. The startup icon
 The principle of compilability reaches further than 'open source'. Any software tester is able to compile the open source software just as efficient as the developer(s). 
 'cross-platform' means the app will run on any machine with a CPU. The developer limits this statement to 'smartphones with an operating system from 2017 to 2020'
 
-Find <> Code -> README.md
+<> Code -> README.md
+
 These are the demands for this app. You are free to join this project IF you agree with ALL in README.md
+
 DEFINITIONS.md
+
 The definitions needed to see if a goal from README.md is met.
+
 CONTRIBUTING.md
-The template for a testreport. Install <>Code -> Releases -> Latest android package and Contribute your Issues -> New Issue -> Test Report [Get Started] -> [Preview]
+
+The template for a testreport. Install 
+`<>Code -> Releases -> Latest android package `
+and Contribute your 
+`Issues -> New Issue -> Test Report [Get Started] -> [Preview]`
+
 PLANNING.md 
-The roadmap of this app's progress
+
+The roadmap for this app's progress
 
 All the hardware you need is a new iMac or hackingtosh, all the software you need is defined in this repository. Possibly Xamarin can be installed on a windows platform, but this will exclude you from being a software tester or developer. Smartphones are tested with build and published app files.
 
