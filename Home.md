@@ -1,8 +1,6 @@
 Welcome to the SARS-COV-2 wiki!
 
-
-
-SARS-COV-2 is a compilable app, cross-platform for smartphones. The startup icon is taken from the picture in this wiki.
+SARS-COV-2 is the open source project, Sars Cov 2 is a compilable app, cross-platform for smartphones. The startup icon is taken from the picture in this wiki.
 
 ![](https://i.imgur.com/qz8q9XK.png)
 
