@@ -1,6 +1,6 @@
 Welcome to the SARS-COV-2 wiki!
 
-![img](https://www.genengnews.com/wp-content/uploads/2020/03/225687_web-e1583178436414.jpg)
+
 
 SARS-COV-2 is a compilable app, cross-platform for smartphones. The startup icon is taken from the picture in this wiki.
 
@@ -32,3 +32,6 @@ Donations are needed for * Apple Developer license for main contributer (TO DO) 
 Current Bitcoin balance 0.00003223 BTC
 Please donate 10 USD, 9.22 EUR or 0.0013 BTC to 
 ![img](https://i.imgur.com/LZWyzZ7.png)
+
+
+![img](https://www.genengnews.com/wp-content/uploads/2020/03/225687_web-e1583178436414.jpg)
