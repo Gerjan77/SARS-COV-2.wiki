@@ -4,6 +4,8 @@ Welcome to the SARS-COV-2 wiki!
 
 SARS-COV-2 is a compilable app, cross-platform for smartphones. The startup icon is taken from the picture in this wiki.
 
+![](https://i.imgur.com/HN8Xpjg.png)![](https://i.imgur.com/T7ewPZR.png)
+
 The principle of compilability reaches further than 'open source'. Any software tester is able to compile the open source software just as efficient as the developer(s). 
 'cross-platform' means the app will run on any machine with a CPU. The developer limits this statement to 'smartphones with an operating system from 2017 to 2020'
 
